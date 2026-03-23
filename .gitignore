@@ -1,0 +1,24 @@
+# Python / Backend
+backend/__pycache__/
+backend/*.py[cod]
+backend/*$py.class
+backend/venv/
+backend/.env
+backend/.venv/
+backend/env/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.env.local
+frontend/.env.development.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project-specific / Temporary
+!sample_bank_statement.csv
+*.log
